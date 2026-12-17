@@ -27,8 +27,8 @@
 # https://mikrotik.com/products/matrix
 #
 PLATFORM="linux/arm64"
-TAILSCALE_VERSION=1.104.5
-VERSION=0.1.41
+TAILSCALE_VERSION=1.106.7
+VERSION=0.1.42
 
 set -eu
 

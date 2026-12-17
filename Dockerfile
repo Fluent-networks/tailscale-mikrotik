@@ -58,7 +58,7 @@ RUN GOARCH=$TARGETARCH go install -ldflags="-w -s\
 
 RUN upx /go/bin/tailscale && upx /go/bin/tailscaled
 
-FROM alpine:3.22.8
+FROM alpine:3.24
 
 RUN apk add --no-cache ca-certificates iptables iptables-legacy iproute2 bash openssh curl jq
 
